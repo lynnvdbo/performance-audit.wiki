@@ -106,13 +106,13 @@ Bij de test van mobiel kon je ook de Chrome User Experience Report zien. Hij is 
 
 <img width="929" height="223" alt="Scherm­afbeelding 2026-04-14 om 23 46 22" src="https://github.com/user-attachments/assets/58965133-e1fb-4b64-9b53-f676f60dc03d" />
 
-https://web.dev/articles/vitals
+https://web.dev/articles/vitals - [LCP](https://web.dev/articles/lcp) - [INP](https://web.dev/articles/inp) - [CLS](https://web.dev/articles/cls)
 
-[LCP](https://web.dev/articles/lcp)
 
-[INP](https://web.dev/articles/inp)
 
-[CLS](https://web.dev/articles/cls)
+
+
+
 
 
 ## 3. WebPageTest

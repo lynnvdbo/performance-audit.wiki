@@ -78,8 +78,22 @@ Er is echt amper verschil tussen de problemen. De enige twee kleine verschillen 
   > Mobiel - 2 long task found 
 
 
-
-
 ## 2. PageSpeed Insights
+
+https://pagespeed.web.dev/
+
+### Mobiel
+
+<img width="857" height="474" alt="Scherm­afbeelding 2026-04-14 om 22 47 26" src="https://github.com/user-attachments/assets/b2459400-2f9a-415d-a939-e5e3c94bf092" />
+
+<img width="857" height="665" alt="Scherm­afbeelding 2026-04-14 om 22 46 53" src="https://github.com/user-attachments/assets/88c235a2-7ba9-4f67-8d53-474b2ec98bb1" />
+
+### Desktop
+
+
+
+
+
+
 ## 3. WebPageTest
 

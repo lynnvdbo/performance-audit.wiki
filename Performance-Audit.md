@@ -34,21 +34,21 @@ ____________________________________________
 
 ## Passed audits (15) - Goede uitkomsten
 
-* Document request latency
-* Optimize DOM size
-* Duplicated JavaScript
-* INP breakdown
-* LCP request discovery
-* Legacy JavaScript
-* Modern HTTP
-* Render blocking requests
-* Optimize viewport for mobile
-* Minify CSS
-* User Timing marks and measures
-* JavaScript execution time 
-* Minimizes main-thread work 
-* Avoid non-composited animations
-* Page didn't prevent back/forward cache restoration
+* Document request latency - Documentverzoek latentie
+* Optimize DOM size - Optimaliseer DOM-grootte
+* Duplicated JavaScript - Gedupliceerde JavaScript
+* INP breakdown - INP-uitsplitsing
+* LCP request discovery - LCP-verzoekontdekking
+* Legacy JavaScript - Verouderde JavaScript
+* Modern HTTP - Moderne HTTP
+* Render blocking requests - Render-blokkerende verzoeken
+* Optimize viewport for mobile - Optimaliseer viewport voor mobiel
+* Minify CSS - Minificeer CSS
+* User Timing marks and measures - Gebruikstiming markeringen en metingen
+* JavaScript execution time - JavaScript uitvoeringstijd
+* Minimizes main-thread work - Minimaliseert werk op de hoofdthread
+* Avoid non-composited animations - Vermijd niet-samengestelde animaties
+* Page didn't prevent back/forward cache restoration - Pagina verhinderde herstel van voor-/achteruitcache niet
 
 
 ### 2. PageSpeed Insights

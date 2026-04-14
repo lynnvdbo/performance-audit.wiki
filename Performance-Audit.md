@@ -98,7 +98,21 @@ Er is een verschil van 17% tussen de twee testen. Het grootste verschil wat ik g
 
 Er is een verschil van 21% tussen de twee testen. Net zoals bij mobiel zijn de 'Total Blocking Time' en 'Speed Index' niet goed. BIj Total Blocking Time is het zelfs van 0s naar 1.140 ms gegaan, ik denk ook dat dit een grote rol speelt dat het percentage 21% minder is. Daarnaast is het net zoals bij mobiel dat javascript er voor zorgt dat de website langere tijd nodig heeft om te laden.
 
+## Chrome User Experience Report ([Crux](https://developer.chrome.com/docs/crux?hl=nl))
 
+Bij de test van mobiel kon je ook de Chrome User Experience Report zien. Hij is niet geslaagd, dat kom doordat de Interaction to Next Paint (INP) niet voldoet aan de goede resultaten. Hij moet namelijk onder de 200ms zijn en hij is 202ms waardoor hij nu _needs improvement_ is inplaats van _good_.
+
+<img width="992" height="528" alt="Scherm­afbeelding 2026-04-14 om 23 37 53" src="https://github.com/user-attachments/assets/af3bc181-af47-4481-954c-4a119bd7b67d" />
+
+<img width="929" height="223" alt="Scherm­afbeelding 2026-04-14 om 23 46 22" src="https://github.com/user-attachments/assets/58965133-e1fb-4b64-9b53-f676f60dc03d" />
+
+https://web.dev/articles/vitals
+
+[LCP](https://web.dev/articles/lcp)
+
+[INP](https://web.dev/articles/inp)
+
+[CLS](https://web.dev/articles/cls)
 
 
 ## 3. WebPageTest

@@ -43,7 +43,7 @@ ____________________________________________
 * Modern HTTP - Moderne HTTP
 * Render blocking requests - Render-blokkerende verzoeken
 * Optimize viewport for mobile - Optimaliseer viewport voor mobiel
-* Minify CSS - Minificeer CSS
+* Minify CSS - Minimaliseer CSS
 * User Timing marks and measures - Gebruikstiming markeringen en metingen
 * JavaScript execution time - JavaScript uitvoeringstijd
 * Minimizes main-thread work - Minimaliseert werk op de hoofdthread

@@ -14,23 +14,23 @@ ____________________________________________
 
 ## Diagnostics (6) - Problemen
 
-* Image elements do not have explicit width and height
-  > kjwehrwkkljr
+1. Image elements do not have explicit width and height
+   > Geef een vaste breedte en hoogte voor de afbeeldingen zodat de pagina niet verschuift en alles gewoon netjes blijft staan. [meer info](https://web.dev/articles/optimize-cls?utm_source=lighthouse&utm_medium=devtools#images_without_dimensions)
 
-* Minify JavaScript
-  > kjwehrwkkljr
+2. Minify JavaScript
+   > Door JavaScript-bestanden kleiner te maken, worden ze minder groot en laden ze sneller. [meer info](https://developer.chrome.com/docs/lighthouse/performance/unminified-javascript?utm_source=lighthouse&utm_medium=devtools&hl=nl)
 
-* Reduce unused CSS 
-  > kjwehrwkkljr
+3. Reduce unused CSS 
+   > Verwijder CSS die niet wordt gebruikt en laad de styling die je pas later nodig hebt wat later in, zodat er minder data wordt gebruikt en de pagina sneller laadt. [meer info](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules?utm_source=lighthouse&utm_medium=devtools&hl=nl)
 
-* Reduce unused JavaScript 
-  > kjwehrwkkljr
+4. Reduce unused JavaScript 
+   > Gebruik minder JavaScript die je niet nodig hebt en laad scripts pas als ze echt nodig zijn, zodat de website minder data gebruikt en sneller werkt. [meer info](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript?utm_source=lighthouse&utm_medium=devtools&hl=nl)
 
-* Avoid enormous network payloads
-  > kjwehrwkkljr
+5. Avoid enormous network payloads
+   > Als een website veel data gebruikt, kost dat mensen meer geld en duurt het ook langer voordat de pagina klaar is met laden. [meer info](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight?utm_source=lighthouse&utm_medium=devtools&hl=nl)
 
-* Avoid long main-thread tasks
-  > kjwehrwkkljr
+6. Avoid long main-thread tasks
+   > Laat zien welke taken het langst duren op de hoofdtaak van de computer, zodat je kunt zien wat de website traag maakt en invoer vertraagt. [meer info](https://web.dev/articles/optimize-long-tasks?utm_source=lighthouse&utm_medium=devtools)
 
 ## Passed audits (15) - Goede uitkomsten
 

@@ -88,7 +88,9 @@ https://pagespeed.web.dev/
 
 <img width="857" height="665" alt="Scherm­afbeelding 2026-04-14 om 22 46 53" src="https://github.com/user-attachments/assets/88c235a2-7ba9-4f67-8d53-474b2ec98bb1" />
 
-### Er is een verschil van 17% tussen de eerdere lighthousetest. Het grootste verschil wat ik gelijk zie is dat bij de eerdere test de 'Total Blocking Time' en 'Speed Index' groen is en de rest oranje of rood en dat het nu bij deze test juist andersom is. De twee zijn rood en oranje en de andere drie delen zijn groen. Bij deze test zie ik ook dat vooraal JavaScript ervroor zorgt dat de pagina een niet snelt laadt.
+### Verschil lighthouse en pagespeed
+
+Er is een verschil van 17% tussen de twee testen. Het grootste verschil wat ik gelijk zie is dat bij de lighthouse test de 'Total Blocking Time' en 'Speed Index' groen is en de rest oranje of rood en dat het nu bij de pagespeed test juist andersom is. De twee zijn rood en oranje en de andere drie delen zijn groen. Bij deze test zie ik ook dat vooraal JavaScript ervroor zorgt dat de pagina een niet snelt laadt.
 
 ### Desktop
 

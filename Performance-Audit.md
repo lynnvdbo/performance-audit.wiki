@@ -1,6 +1,6 @@
 # Performance Audit - Sjiek aan de Amstel
 
-Ik ga een Performance Audit test doen op de website van Sjiek aan de Amstel
+Ik ga een [Performance Audit](https://github.com/fdnd-task/performance-audit/blob/main/docs/INSTRUCTIONS.md#1-lighthouse-performance-test) test doen op de website van Sjiek aan de Amstel
 ____________________________________________
 
 ## 1. Lighthouse Performance test (mobiel)

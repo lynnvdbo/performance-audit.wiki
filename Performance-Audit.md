@@ -9,7 +9,9 @@ ____________________________________________
 
 <img width="891" height="664" alt="Scherm­afbeelding 2026-04-14 om 21 14 03" src="https://github.com/user-attachments/assets/e8e9e2f6-7acc-4b7f-8b76-7576209e8410" />
 
-### Diagnostics (6) - Problemen
+
+
+## Diagnostics (6) - Problemen
 
 1. Image elements do not have explicit width and height - Afbeeldingen hebben geen vaste hoogte en breedte 
    > Geef een vaste breedte en hoogte voor de afbeeldingen zodat de pagina niet verschuift en alles gewoon netjes blijft staan. [meer info](https://web.dev/articles/optimize-cls?utm_source=lighthouse&utm_medium=devtools#images_without_dimensions)
@@ -29,7 +31,9 @@ ____________________________________________
 6. Avoid long main-thread tasks - Vermijd taken die lang op de hoofdthread draaien.
    > Laat zien welke taken het langst duren op de hoofdtaak van de computer, zodat je kunt zien wat de website traag maakt en invoer vertraagt. [meer info](https://web.dev/articles/optimize-long-tasks?utm_source=lighthouse&utm_medium=devtools)
 
-### Passed audits (15) - Goede uitkomsten
+
+
+## Passed audits (15) - Goede uitkomsten
 
 * Document request latency - Documentverzoek latentie
 * Optimize DOM size - Optimaliseer DOM-grootte
@@ -47,17 +51,17 @@ ____________________________________________
 * Avoid non-composited animations - Vermijd niet-samengestelde animaties
 * Page didn't prevent back/forward cache restoration - Pagina verhinderde herstel van voor-/achteruitcache niet
 
-____________________________________________
 
-### 1. Lighthouse Performance test (desktop)
+
+## 1. Lighthouse Performance test (desktop)
 
 <img width="897" height="684" alt="Scherm­afbeelding 2026-04-14 om 22 13 33" src="https://github.com/user-attachments/assets/e0f996c8-b144-4013-8af0-63ba92cc1ccf" />
 
 <img width="893" height="362" alt="Scherm­afbeelding 2026-04-14 om 22 14 31" src="https://github.com/user-attachments/assets/af2bf8aa-caa5-47ea-a2ea-a8b3f2028a08" />
 
-____________________________________________
 
-### Diagnostics verschillen mobiel en desktop
+
+## Diagnostics verschillen mobiel en desktop
 
 Er is echt amper verschil tussen de problemen. De enige twee kleine verschillen zijn bij 
 
@@ -76,6 +80,6 @@ Er is echt amper verschil tussen de problemen. De enige twee kleine verschillen 
 
 
 
-### 2. PageSpeed Insights
-### 3. WebPageTest
+## 2. PageSpeed Insights
+## 3. WebPageTest
 

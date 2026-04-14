@@ -54,6 +54,25 @@ ____________________________________________
 
 <img width="897" height="684" alt="Scherm­afbeelding 2026-04-14 om 22 13 33" src="https://github.com/user-attachments/assets/e0f996c8-b144-4013-8af0-63ba92cc1ccf" />
 
+<img width="893" height="362" alt="Scherm­afbeelding 2026-04-14 om 22 14 31" src="https://github.com/user-attachments/assets/af2bf8aa-caa5-47ea-a2ea-a8b3f2028a08" />
+
+## Diagnostics verschillen mobiel -> desktop
+
+Er is echt amper verschil tussen de problemen. De enige twee kleine verschillen zijn bij 
+
+* Avoid enormous network payloads
+
+  > Desktop - total size desktop > 12,261 KIB
+
+  > Mobiel - total size mobiel > 7,724 KIB 
+
+* Avoid long main-thread tasks
+
+  > Desktop - 1 long task found
+
+  > Mobiel - 2 long task found 
+
+
 
 
 ### 2. PageSpeed Insights

@@ -23,7 +23,7 @@ ____________________________________________
 3. Reduce unused CSS - Verminder ongebruikte CSS
    > Verwijder CSS die niet wordt gebruikt en laad de styling die je pas later nodig hebt wat later in, zodat er minder data wordt gebruikt en de pagina sneller laadt. [meer info](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules?utm_source=lighthouse&utm_medium=devtools&hl=nl)
 
-4. Reduce unused JavaScript Verminder ongebruikte JS
+4. Reduce unused JavaScript - Verminder ongebruikte JS
    > Gebruik minder JavaScript die je niet nodig hebt en laad scripts pas als ze echt nodig zijn, zodat de website minder data gebruikt en sneller werkt. [meer info](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript?utm_source=lighthouse&utm_medium=devtools&hl=nl)
 
 5. Avoid enormous network payloads - Vermijd enorme netwerkbelastingen.
@@ -35,7 +35,6 @@ ____________________________________________
 ## Passed audits (15) - Goede uitkomsten
 
 * Document request latency
-  > Verwijder grote, dubbele JavaScript-modules uit bundels om het onnodige dataverbruik door netwerkactiviteit te verminderen.
 * Optimize DOM size
 * Duplicated JavaScript
 * INP breakdown

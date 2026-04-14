@@ -3,7 +3,7 @@
 Ik ga een Performance Audit test doen op de website van Sjiek aan de Amstel
 ____________________________________________
 
-### 1. Lighthouse Performance test (mobile)
+### 1. Lighthouse Performance test (mobiel)
 
 <img width="897" height="694" alt="Scherm­afbeelding 2026-04-14 om 20 43 08" src="https://github.com/user-attachments/assets/85758e5a-9f17-4bd6-be15-640ffb49efba" />
 
@@ -49,6 +49,11 @@ ____________________________________________
 * Minimizes main-thread work - Minimaliseert werk op de hoofdthread
 * Avoid non-composited animations - Vermijd niet-samengestelde animaties
 * Page didn't prevent back/forward cache restoration - Pagina verhinderde herstel van voor-/achteruitcache niet
+
+### 1. Lighthouse Performance test (desktop)
+
+<img width="897" height="684" alt="Scherm­afbeelding 2026-04-14 om 22 13 33" src="https://github.com/user-attachments/assets/e0f996c8-b144-4013-8af0-63ba92cc1ccf" />
+
 
 
 ### 2. PageSpeed Insights

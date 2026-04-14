@@ -84,17 +84,19 @@ https://pagespeed.web.dev/
 
 ### Mobiel
 
-<img width="857" height="474" alt="Scherm­afbeelding 2026-04-14 om 22 47 26" src="https://github.com/user-attachments/assets/b2459400-2f9a-415d-a939-e5e3c94bf092" />
-
 <img width="857" height="665" alt="Scherm­afbeelding 2026-04-14 om 22 46 53" src="https://github.com/user-attachments/assets/88c235a2-7ba9-4f67-8d53-474b2ec98bb1" />
 
-### Verschil lighthouse en pagespeed
+### Verschil lighthouse en pagespeed (mobiel)
 
-Er is een verschil van 17% tussen de twee testen. Het grootste verschil wat ik gelijk zie is dat bij de lighthouse test de 'Total Blocking Time' en 'Speed Index' groen is en de rest oranje of rood en dat het nu bij de pagespeed test juist andersom is. De twee zijn rood en oranje en de andere drie delen zijn groen. Bij deze test zie ik ook dat vooraal JavaScript ervroor zorgt dat de pagina een niet snelt laadt.
+Er is een verschil van 17% tussen de twee testen. Het grootste verschil wat ik gelijk zie is dat bij de lighthouse test de 'Total Blocking Time' en 'Speed Index' groen is en de rest oranje of rood en dat het nu bij de pagespeed test juist andersom is. De twee zijn rood en oranje en de andere drie delen zijn groen. Bij deze test zie ik ook dat vooral JavaScript ervoor zorgt dat de pagina een niet snelt laadt.
 
 ### Desktop
 
+<img width="857" height="665" alt="Scherm­afbeelding 2026-04-14 om 23 08 38" src="https://github.com/user-attachments/assets/2f0092ff-564f-4215-9509-a12270599aa5" />
 
+### Verschil lighthouse en pagespeed (desktop)
+
+Er is een verschil van 21% tussen de twee testen. Net zoals bij mobiel zijn de 'Total Blocking Time' en 'Speed Index' niet goed. BIj Total Blocking Time is het zelfs van 0s naar 1.140 ms gegaan, ik denk ook dat dit een grote rol speelt dat het percentage 21% minder is. Daarnaast is het net zoals bij mobiel dat javascript er voor zorgt dat de website langere tijd nodig heeft om te laden.
 
 
 

@@ -112,4 +112,7 @@ https://web.dev/articles/vitals - [LCP](https://web.dev/articles/lcp) - [INP](ht
 
 <img width="1200" height="1000" alt="waterfall-sjiek" src="https://github.com/user-attachments/assets/3882bd09-39af-4fd0-bf2f-66c7564bac54" />
 
+### Bevindingen
+
+Ik vind het nog lastig om te de performance problemen te verklaren ook, maar wat mij gelijk opvalt is javascript een groot deel is dat de website sloom laadt, omdat ze veel secondes nodig hebben om te laden.
 

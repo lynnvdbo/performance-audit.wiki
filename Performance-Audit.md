@@ -108,7 +108,7 @@ Bij de test van mobiel kon je ook de Chrome User Experience Report zien. Hij is 
 
 https://web.dev/articles/vitals - [LCP](https://web.dev/articles/lcp) - [INP](https://web.dev/articles/inp) - [CLS](https://web.dev/articles/cls)
 
-## 3. WebPageTest
+## 3. Waterfall (WebPageTest)
 
 <img width="1200" height="1000" alt="waterfall-sjiek" src="https://github.com/user-attachments/assets/3882bd09-39af-4fd0-bf2f-66c7564bac54" />
 

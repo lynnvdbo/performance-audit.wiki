@@ -116,5 +116,5 @@ https://web.dev/articles/vitals - [LCP](https://web.dev/articles/lcp) - [INP](ht
 
 Ik vind het nog lastig om te de performance problemen te verklaren ook, maar wat mij gelijk opvalt is javascript een groot deel is dat de website sloom laadt, omdat ze veel secondes nodig hebben om te laden.
 
-Plaatjes kunnen wel tegelijk ingeladen worden (paarse blokjes)en andere dingen zijn vaak afhankelijk van elkaar wat er ingeladen wordt. De fonts (blauwe blokjes) kunnen zoals je ziet soms wel tegelijk met wat ander ingeladen worden.
+Plaatjes kunnen wel tegelijk ingeladen worden (paarse blokjes) en andere dingen zijn vaak afhankelijk van elkaar wat er ingeladen wordt. De fonts (blauwe blokjes) kunnen zoals je ziet soms wel tegelijk met wat ander ingeladen worden.
 

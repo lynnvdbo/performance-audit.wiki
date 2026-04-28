@@ -78,9 +78,7 @@ Er is echt amper verschil tussen de problemen. De enige twee kleine verschillen 
   > Mobiel - 2 long task found 
 
 
-## 2. PageSpeed Insights
-
-https://pagespeed.web.dev/
+## 2. [PageSpeed Insights](https://pagespeed.web.dev/)
 
 ### Mobiel
 
